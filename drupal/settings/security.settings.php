@@ -79,6 +79,7 @@ $config['module_permissions.settings']['managed_modules'] = [
   'webform_image_select',
   'webform_node',
   'webform_ui',
+  'workbench_email',
 ];
 
 /**
