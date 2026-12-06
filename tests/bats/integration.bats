@@ -55,6 +55,7 @@ load _helpers_govcms
   composer config allow-plugins.drupal/core-composer-scaffold true
   composer config allow-plugins.oomphinc/composer-installers-extender true
   composer config allow-plugins.phpstan/extension-installer true
+  composer config allow-plugins.symfony/runtime true
 
   composer install --no-interaction --ignore-platform-reqs
 
