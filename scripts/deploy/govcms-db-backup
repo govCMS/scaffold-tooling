@@ -57,7 +57,7 @@ fi
 
 mkdir -p "$GOVCMS_BACKUP_DIR"
 # shellcheck disable=SC2086
-"$DRUSH" sql:dump $dump_opts --gzip --extra-dump=--no-tablespaces --result-file="$GOVCMS_BACKUP_DIR/pre-deploy-dump.sql"
+"$DRUSH" sql:dump $dump_opts --gzip --extra-dump="--disable-ssl --no-tablespaces" --result-file="$GOVCMS_BACKUP_DIR/pre-deploy-dump.sql"
 
 echo "[info]: Backup saved to $GOVCMS_BACKUP_DIR/pre-deploy-dump.sql."
 
