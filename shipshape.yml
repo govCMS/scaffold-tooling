@@ -37,12 +37,14 @@ checks:
           is-list: true
           optional: true
           disallowed:
+            - admin tfa settings
             - administer config permissions
             - administer modules
             - administer permissions
             - administer seckit
             - administer site configuration
             - administer software updates
+            - disable own tfa
             - import configuration
             - synchronize configuration
             - use PHP for google analytics tracking visibility
@@ -59,6 +61,7 @@ checks:
             - 'access content overview'
             - 'access site reports'
             - 'access user profiles'
+            - 'admin tfa settings'
             - 'administer account settings'
             - 'administer blocks'
             - 'administer comment types'
@@ -85,6 +88,7 @@ checks:
             - 'bypass node access'
             - 'create url aliases'
             - 'delete all revisions'
+            - 'disable own tfa'
             - 'import configuration'
             - 'revert all revisions'
             - 'synchronize configuration'
@@ -220,12 +224,14 @@ checks:
     - name: '[DATABASE] Disallowed permissions on active site'
       severity: high
       disallowed:
+        - admin tfa settings
         - administer config permissions
         - administer modules
         - administer permissions
         - administer seckit
         - administer site configuration
         - administer software updates
+        - disable own tfa
         - import configuration
         - synchronize configuration
         - use PHP for google analytics tracking visibility
@@ -243,6 +249,7 @@ checks:
         - 'access content overview'
         - 'access site reports'
         - 'access user profiles'
+        - 'admin tfa settings'
         - 'administer account settings'
         - 'administer blocks'
         - 'administer comment types'
@@ -269,6 +276,7 @@ checks:
         - 'bypass node access'
         - 'create url aliases'
         - 'delete all revisions'
+        - 'disable own tfa'
         - 'import configuration'
         - 'revert all revisions'
         - 'synchronize configuration'
